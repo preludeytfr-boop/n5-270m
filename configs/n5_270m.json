@@ -1,0 +1,10 @@
+{
+  "d_model": 1024,
+  "n_layers": 20,
+  "q_heads": 16,
+  "kv_heads": 4,
+  "vocab_size": 32768,
+  "seq_len": 1024,
+  "weight_tying": true,
+  "web_enabled": false
+}

@@ -1,0 +1,22 @@
+# Poids, checkpoints et données générées
+*.bin
+*.gguf
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Secrets et identifiants
+.env
+.env.*
+!.env.example
+*.token
+kaggle.json
+token.json
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
